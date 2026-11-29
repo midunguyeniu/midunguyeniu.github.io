@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.midunguyeniu.twistboard",
+      "sha256_cert_fingerprints": [
+        "FA:1E:CF:0E:0C:12:D1:D0:F7:6B:30:1F:30:9A:C0:F7:60:CF:6D:60:67:BF:D6:E6:A0:D6:A4:D1:8A:BD:AE:15"
+      ]
+    }
+  }
+]
