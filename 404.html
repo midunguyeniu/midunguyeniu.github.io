@@ -1,0 +1,7 @@
+<!doctype html><meta charset="utf-8"><title>BrainBoard</title>
+<script>
+// Link cũ dạng /twistboard/games/xxx/#room=MÃ -> site mới, giữ nguyên đường dẫn + #room. Đường dẫn khác thì về trang chủ site mới.
+var p = location.pathname;
+location.replace("https://brainboardgame.pages.dev" + (/^\/twistboard(\/|$)/.test(p) ? p.replace(/^\/twistboard/, "") + location.search + location.hash : "/"));
+</script>
+<a href="https://brainboardgame.pages.dev/">BrainBoard</a>
